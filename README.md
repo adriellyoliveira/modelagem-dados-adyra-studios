@@ -101,69 +101,69 @@ A maneira correta seria fazer a separação dessas informações para não causa
 
 ## 2. Das telas às entidades
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/login.jpeg" alt="Página de Login">
+<img src="./docs/telas/login.jpeg" alt="Página de Login">
 A página de login permite que o usuário acesse sua conta utilizando nome de usuário ou e-mail e senha. Também oferece opções para lembrar o login, recuperar a senha e criar uma nova conta. No banco de dados, são utilizadas três entidades: Usuário, Seção e Recuperação de senha, responsáveis por armazenar os dados de acesso e garantir o gerenciamento das contas.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/esquecisenha.jpeg" alt="Esqueci a Senha">
+<img src="./docs/telas/esquecisenha.jpeg" alt="Esqueci a Senha">
 A página de recuperação de senha permite que o usuário redefina sua senha caso tenha esquecido. Para isso, ele informa seu e-mail e recebe instruções para criar uma nova senha. No banco de dados, são utilizadas duas entidades: Usuário e Recuperação de senha, responsáveis por armazenar os dados do usuário e controlar as solicitações de recuperação.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/senhalink.jpeg" alt="Link Senha">
+<img src="./docs/telas/senhalink.jpeg" alt="Link Senha">
 Essa página confirma ao usuário que o e-mail foi cadastrado e que um link para redefinir a senha foi enviado. Caso não encontre o e-mail, ele pode verificar o spam ou solicitar o reenvio do link
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/novasenha.jpeg" alt="Nova senha">
+<img src="./docs/telas/novasenha.jpeg" alt="Nova senha">
 Essa página permite que o usuário crie uma nova senha após solicitar a recuperação. Ele deve preencher os campos de nova senha e confirmação da senha e, em seguida, clicar em salvar para atualizar o acesso à conta. No banco de dados, são utilizadas duas entidades: Usuário e Recuperação, responsáveis por armazenar os dados do usuário e controlar o processo de redefinição da senha.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/cadastro.jpeg" alt="Cadastro">
+<img src="./docs/telas/cadastro.jpeg" alt="Cadastro">
 A página de cadastro permite que um novo usuário crie uma conta na plataforma, preenchendo seu nome de usuário, e-mail e senha, além de confirmar a senha
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/escolhagrupo.jpeg" alt="Escolha um grupo">
+<img src="./docs/telas/escolhagrupo.jpeg" alt="Escolha um grupo">
 A página de escolha de grupo permite que o usuário selecione seu grupo de K-pop favorito entre as opções disponíveis. Após escolher, ele pode clicar em continuar para avançar no cadastro. No banco de dados, são utilizadas duas entidades: Usuário e Grupo , responsáveis por armazenar os dados da conta e as informações dos grupos, como nome, imagem e descrição.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/integrantefavorita.jpeg" alt="Integrante Favorita">
+<img src="./docs/telas/integrantefavorita.jpeg" alt="Integrante Favorita">
 Essa página permite que o usuário escolha sua integrante favorita dentro do grupo selecionado anteriormente. Ele pode selecionar uma das integrantes e clicar em continuar para avançar no cadastro. No banco de dados, são utilizadas duas entidades: Usuário e Integrante , responsáveis por armazenar os dados da conta e as informações das integrantes, incluindo nome, imagem e grupo ao qual pertencem.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/perfilusuario (2).jpeg" alt="Perfil Usuário">
+<img src="./docs/telas/perfilusuario (2).jpeg" alt="Perfil Usuário">
 
 A página de perfil apresenta as principais informações do usuário, como foto de perfil, nível, experiência e moedas conquistadas. Também permite visualizar seus photocards, artistas favoritos, wishlist, coleções e conquistas. No banco de dados, são utilizadas seis entidades: Usuário, Photocard, Coleção, Conquistas, Artistas e Wishlist, responsáveis por armazenar e organizar as informações do perfil e o progresso do usuário na plataforma.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/artista.jpeg" alt="Artista">
+<img src="./docs/telas/artista.jpeg" alt="Artista">
 A página de edição de artistas permite que o usuário selecione até quatro artistas favoritos entre as opções disponíveis. Após escolher, basta clicar em confirmar para salvar suas preferências. No banco de dados, são utilizadas duas entidades: Usuário e Artistas, responsáveis por armazenar as informações do perfil e os dados dos artistas selecionados.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/notconfigu.jpeg" alt="NotConfig">
+<img src="./docs/telas/notconfigu.jpeg" alt="NotConfig">
 A página de notificações permite que o usuário visualize avisos sobre novas coleções, atualizações e solicitações de amizade, podendo aceitar ou recusar pedidos. Já a página de configurações oferece opções para gerenciar a conta, perfil, segurança, aparência e preferências. No banco de dados, são utilizadas quatro entidades: Notificação, Solicitação, Usuário e Configuração, responsáveis por armazenar e organizar as notificações, pedidos de amizade, dados da conta e preferências do usuário.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/pacote.jpeg" alt="Pacotes">
+<img src="./docs/telas/pacote.jpeg" alt="Pacotes">
 
 A página de pacotes permite que o usuário compre e abra pacotes de photocards, escolhendo entre as opções Normal, Premium e Especial, utilizando moedas ou diamantes. No banco de dados, são utilizadas cinco entidades: Pacotes, Moeda, Usuário, Compra e Photocard, responsáveis por armazenar os dados dos pacotes, saldos, compras realizadas e cards obtidos.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/colecaogrupo.jpeg" alt="ColeçãoGrupo">
+<img src="./docs/telas/colecaogrupo.jpeg" alt="ColeçãoGrupo">
 
 A página de coleção de grupos permite que o usuário explore os grupos de K-pop disponíveis e visualize seus álbuns, temas e photocards. Assim, ele pode acompanhar e completar suas coleções. No banco de dados, são utilizadas cinco entidades: Grupo, Álbum, Temas, Photocard e Coleção, responsáveis por armazenar as informações dos grupos, álbuns, temas e cards disponíveis e coletados pelo usuário.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/cartasgrupo.jpg" alt="CartasGrupo">
+<img src="./docs/telas/cartasgrupo.jpg" alt="CartasGrupo">
 
 A página de cartas do grupo permite que o usuário visualize os photocards disponíveis de um grupo, podendo organizá-los por recentes, integrante ou tema. Também é possível visualizar mais cartas e acompanhar os cards disponíveis para completar a coleção. No banco de dados, são utilizadas seis entidades: Grupo, Álbum, Temas, Photocard, Coleção e Integrante, responsáveis por armazenar e organizar as informações dos grupos, integrantes e cartas.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/colecaoalbum.jpg" alt="ColeçãoAlbum">
+<img src="./docs/telas/colecaoalbum.jpg" alt="ColeçãoAlbum">
 
 A página de coleção de álbuns permite que o usuário explore os álbuns disponíveis, visualizando suas capas e informações. Também é possível filtrar por grupo e acompanhar o progresso das coleções. No banco de dados, são utilizadas seis entidades: Grupo, Álbum, Usuário, Photocard, Coleção e Integrante, responsáveis por armazenar os dados dos álbuns, grupos, cards e o progresso de cada usuário em suas coleções.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/cartasalbum.jpg" alt="CartasAlbum">
+<img src="./docs/telas/cartasalbum.jpg" alt="CartasAlbum">
 A página de cartas do álbum permite que o usuário visualize todos os photocards disponíveis, podendo filtrar entre cartas obtidas, faltantes e todas. Também mostra o progresso da coleção e identifica quais cartas ainda estão bloqueadas. No banco de dados, são utilizadas cinco entidades: Álbum, Usuário, Photocard, Coleção Usuário e Integrante, responsáveis por armazenar os dados do álbum, os cards e o progresso de cada usuário na coleção.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/detalhescartas.jpeg" alt="DetalhesCarta">
+<img src="./docs/telas/detalhescartas.jpeg" alt="DetalhesCarta">
 Nessa página, mostra como funciona a visualização dos detalhes de uma Photocard quando o usuário seleciona uma carta. Do lado esquerdo, temos as informações exibidas na interface, como nome, integrante, raridade, coleção e tema. são utilizadas tres entidades: Grupo, Integrante e Photocard, com seus respectivos atributos, mostrando como os dados serão organizados e relacionados no banco de dados.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/recompensas.jpeg" alt="recompensas">
+<img src="./docs/telas/recompensas.jpeg" alt="recompensas">
 Essa tela aparece quando o usuário conclui uma missão. Ela mostra as recompensas recebidas, como pontos de XP e moedas. Ao clicar em Coletar Recompensas, os valores são adicionados à conta do usuário. No banco de dados, essas informações são organizadas para registrar as recompensas, as missões concluídas e o histórico de coletas.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/detalhescompra.jpeg" alt="detalhesCompra">
+<img src="./docs/telas/detalhescompra.jpeg" alt="detalhesCompra">
 Essa tela apresenta os detalhes de uma compra, mostrando o produto selecionado, a quantidade de moedas que o usuário receberá e o preço em diamantes. Ao clicar em **Comprar**, a transação é realizada e o saldo é atualizado. No banco de dados, as entidades organizam as informações dos produtos, das compras, dos usuários e dos saldos.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/lojadimas.jpeg" alt="LojasDimas">
+<img src="./docs/telas/lojadimas.jpeg" alt="LojasDimas">
 Essa tela apresenta a loja de diamantes, onde o usuário pode visualizar os pacotes disponíveis, suas quantidades e preços. Ao selecionar um pacote e clicar em **Comprar**, o usuário realiza a compra. No banco de dados, as entidades organizam as informações dos produtos, das compras, dos usuários e dos saldos, permitindo registrar as transações e atualizar os valores disponíveis na conta.
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/lojacolecoes.jpeg" alt="LojaColeções">
+<img src="./docs/telas/lojacolecoes.jpeg" alt="LojaColeções">
 Essa tela apresenta a loja de coleções, onde o usuário pode visualizar diferentes coleções disponíveis, seus grupos, álbuns e preços em diamantes. Ao selecionar uma coleção, é possível realizar a compra utilizando o saldo disponível. No banco de dados, as entidades organizam as informações das coleções, grupos, álbuns, usuários e compras, permitindo registrar as aquisições e atualizar os saldos.
 
 
@@ -175,7 +175,7 @@ Essa tela apresenta a loja de coleções, onde o usuário pode visualizar difere
 
 ## 3. Diagrama Entidade-Relacionamento (DER)
 
-<img src="../modelagem-dados-adyra-studios/docs/telas/DER-BSIDE-Page-1.drawio (1).png" alt="DER">
+<img src="./docs/telas/DER-BSIDE-Page-1.drawio (1).png" alt="DER">
 
 O DER do B-SIDE representa a organização do banco de dados do projeto. Ele possui 20 tabelas responsáveis por armazenar informações dos usuários, amizades, artistas, coleções, photocards, missões, conquistas e loja.
 
